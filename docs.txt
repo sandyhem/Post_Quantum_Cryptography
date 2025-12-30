@@ -1,0 +1,5 @@
+sudo apt-get install bpfcc-tools libbpfcc-dev
+sudo apt install python3.12-venv
+santhosh@santhosh-VirtualBox:~/Projects$ python3 -m venv venv
+santhosh@santhosh-VirtualBox:~/Projects$ source venv/bin/activate
+
